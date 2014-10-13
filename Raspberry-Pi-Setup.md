@@ -1,4 +1,4 @@
-Here's the process I used for setting up SolarMax PVoutput Logger for a Raspberry Pi. Though I expect it's largely the same for any Linux environment.
+Here's the process I used for setting up Logger for a Raspberry Pi. Though I expect it's largely the same for any Linux environment.
 
 1. Check your SolarMax inverter is accessible on your local network
   I. Connect inverter via the (RS485/LAN) to your router.
