@@ -17,18 +17,21 @@ Note! You can only communicate with your inverter during daylight hours. When th
 
 2. Make sure you've got a functioning Raspberry Pi Install. See [NOOBS setup](http://www.raspberrypi.org/help/noobs-setup/)
 3. Clone the Project 
+
 `git clone https://github.com/MattCordell/SolarMax_PVoutputLogger.git`
 4. If not using the default IP, Device, and Port values mentioned above. Change them in SolarMax_PVoutLiveLog.py
 5. Go to http://pvoutput.org/account.jsp and check your account settings.
 a) make sure API Access is *enabled*.
 b) Note the API Key, and System ID.
 6. The Logger, takes two arguments. Your API Key, and System ID. Don't share your API Key. Try calling the logger from the console as:
+
 `$ python /home/pi/SolarMax_PVoutputLogger/SolarMax_PVoutLiveLog.py <YourAPIKey> <YourSystemId>`
 Replace <YourAPIKey> & <YourSystemId> with your own values.
 If this works. You're good to go with scheduling the Cron job! Else. Sort yourself out.
 
 Scheduling:
 Create a cron job with the following
+
 `*/5 5-19 * * * python /home/pi/SolarMax_PVoutputLogger/SolarMax_PVoutLiveLog.py <YourAPIKey> <YourSystemId>`
 This will call the logging script every 5 minutes. Between 5am, and 7pm, Everyday.
 Change the start and end times, depending on what your local sunrise/sunset times are.
