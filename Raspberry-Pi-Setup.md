@@ -1,12 +1,12 @@
 Here's the process I used for setting up SolarMax PVoutput Logger for a Raspberry Pi. Though I expect it's largely the same for any Linux environment.
 
 1. Check your SolarMax inverter is accessible on your local network
-I. Connect inverter via the (RS485/LAN) to your router.
-II. Enable the ethernet interace on your inverter. (see section 6.4.2.6 of the SolarMax manual).
-III. Check the Device Adress, IP Adress, netmask, and TCP Port. Also 6.4.2.6 (and 7.1)
- - the defaults: IP:Port - 192.168.1.123:12345 and device number 1. Should be sufficient.
-III. Ping your device. "ping 192.168.1.123". All well, you should get a response.
-IV. Optional, but recomended. Instal the [Official SolarMax Software](http://www.solarmax.com/au/en/downloads/software/maxmonitoring/). As an extra check things work.
+  I. Connect inverter via the (RS485/LAN) to your router.
+  II. Enable the ethernet interace on your inverter. (see section 6.4.2.6 of the SolarMax manual).
+  III. Check the Device Adress, IP Adress, netmask, and TCP Port. Also 6.4.2.6 (and 7.1)
+       - the defaults: IP:Port - 192.168.1.123:12345 and device number 1. Should be sufficient.
+  III. Ping your device. "ping 192.168.1.123". All well, you should get a response.
+  IV. Optional, but recomended. Instal the [Official SolarMax Software](http://www.solarmax.com/au/en/downloads/software/maxmonitoring/). As an extra check things work.
 
 Note! You can only communicate with your inverter during daylight hours. When the sun is down. It's offline.
 
