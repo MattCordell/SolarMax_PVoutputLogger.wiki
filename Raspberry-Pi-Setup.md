@@ -7,7 +7,6 @@ Here's the process I used for setting up Logger for a Raspberry Pi. Though I exp
   II. Enable the ethernet interace on your inverter. (see section 6.4.2.6 of the SolarMax manual).
 
   III. Check the Device Adress, IP Adress, netmask, and TCP Port. Also 6.4.2.6 (and 7.1)
-
        the defaults: IP:Port - 192.168.1.123:12345 and device number 1. Should be sufficient.
 
   III. Ping your device. "ping 192.168.1.123". All well, you should get a response.
