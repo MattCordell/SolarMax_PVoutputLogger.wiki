@@ -16,9 +16,7 @@ Here's the process I used for setting up Logger for a Raspberry Pi. Though I exp
 Note! You can only communicate with your inverter during daylight hours. When the sun is down. It's offline.
 
 2. Make sure you've got a functioning Raspberry Pi Install. See [NOOBS setup](http://www.raspberrypi.org/help/noobs-setup/)
-3. Clone the Project 
-
-`git clone https://github.com/MattCordell/SolarMax_PVoutputLogger.git`
+3. Clone the Project `git clone https://github.com/MattCordell/SolarMax_PVoutputLogger.git`
 4. If not using the default IP, Device, and Port values mentioned above. Change them in SolarMax_PVoutLiveLog.py
 5. Go to http://pvoutput.org/account.jsp and check your account settings.
 a) make sure API Access is *enabled*.
